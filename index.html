@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<title>TechShop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="images/techshop_logo.png" alt="TechShop">
+</div>
+
+<nav class="menu">
+
+<input type="text" id="search" placeholder="Tìm sản phẩm..." class="search-box">
+
+<a href="index.html">Trang chủ</a>
+<a href="phone.html">Điện thoại</a>
+<a href="laptop.html">Laptop</a>
+<a href="accessory.html">Phụ kiện</a>
+
+<a href="cart.html">🛒 Giỏ hàng</a>
+
+<div class="account">
+
+<div class="account-btn" onclick="toggleMenu()">
+<img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="avatar">
+<span id="username">Tài khoản</span>
+</div>
+
+<div class="account-menu" id="accountMenu">
+
+<a id="loginLink" href="login.html">Đăng nhập</a>
+<a id="registerLink" href="register.html">Đăng ký</a>
+<a id="profileLink" href="profile.html">Thông tin</a>
+<a id="ordersLink" href="orders.html">Đơn hàng</a>
+<a id="logoutLink" href="#" onclick="logout()">Đăng xuất</a>
+
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+
+<!-- BANNER -->
+
+<div class="banner">
+
+<div class="banner-slide">
+
+<img src="images/banner1.jpg">
+<img src="images/banner2.jpg">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+<img src="images/banner1.jpg">
+<img src="images/banner2.jpg">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9">
+
+</div>
+
+</div>
+
+<div class="brand-bar">
+
+<div class="brand-item">SAMSUNG</div>
+<div class="brand-item">iPhone</div>
+<div class="brand-item">XIAOMI</div>
+<div class="brand-item">OPPO</div>
+<div class="brand-item">VIVO</div>
+<div class="brand-item">REALME</div>
+<div class="brand-item">HONOR</div>
+<div class="brand-item">NOKIA</div>
+
+</div>
+
+<!-- SẢN PHẨM -->
+
+<section class="products">
+
+
+<div class="product">
+<img src="images/iphone.jpg">
+<h3>iPhone 15</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 128GB</p>
+<p class="info">Màn hình: 6.1 inch</p>
+<p class="price">20.000.000đ</p>
+<button onclick="addToCart('iPhone 15',20000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/samsung.jpg">
+<h3>Samsung Galaxy S26</h3>
+<p class="info">RAM: 12GB</p>
+<p class="info">Bộ nhớ: 256GB</p>
+<p class="info">Màn hình: 6.9 inch</p>
+<p class="price">18.000.000đ</p>
+<button onclick="addToCart('Samsung Galaxy S26',18000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/xiaomi.jpg">
+<h3>Xiaomi Redmi Note 14</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 128GB</p>
+<p class="info">Màn hình: 6.67 inch</p>
+<p class="price">10.000.000đ</p>
+<button onclick="addToCart('Xiaomi Redmi Note 14',10000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/oppo.jpg">
+<h3>Oppo A06 Pro</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 128GB</p>
+<p class="info">Màn hình: 6.57 inch</p>
+<p class="price">8.290.000đ</p>
+<button onclick="addToCart('Oppo A06 Pro',8290000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/vivo.jpg">
+<h3>Vivo Y19s Pro</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 128GB</p>
+<p class="info">Màn hình: 6.68 inch</p>
+<p class="price">5.000.000đ</p>
+<button onclick="addToCart('Vivo Y19s Pro',5000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/macbook.jpg">
+<h3>Macbook Pro M3</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 512GB</p>
+<p class="price">30.000.000đ</p>
+<button onclick="addToCart('Macbook Pro M3',30000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/dell.jpg">
+<h3>Dell XPS 13</h3>
+<p class="info">RAM: 8GB</p>
+<p class="info">Bộ nhớ: 512GB</p>
+<p class="price">25.000.000đ</p>
+<button onclick="addToCart('Dell XPS 13',25000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/gaming.jpg">
+<h3>ASUS ROG G16</h3>
+<p class="info">RAM: 16GB</p>
+<p class="info">Bộ nhớ: 1TB</p>
+<p class="price">54.000.000đ</p>
+<button onclick="addToCart('ASUS ROG G16',54000000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/headphone.jpg">
+<h3>Tai nghe Bluetooth Wiwu Airbuds</h3>
+<p class="price">500.000đ</p>
+<button onclick="addToCart('Tai nghe Wiwu',500000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/banphim.jpg">
+<h3>Bàn phím không dây Silent</h3>
+<p class="price">1.490.000đ</p>
+<button onclick="addToCart('Ban phim',1490000)">Thêm vào giỏ hàng</button>
+</div>
+
+
+<div class="product">
+<img src="images/chuot.jpg">
+<h3>Chuột Gaming S12 Pro</h3>
+<p class="price">240.000đ</p>
+<button onclick="addToCart('Chuot gaming',240000)">Thêm vào giỏ hàng</button>
+</div>
+
+<div class="product">
+<img src="images/solanh.jpg">
+<h3>Quạt Tải Nhiệt X65 Pro</h3>
+<p class="price">500.000đ</p>
+<button onclick="addToCart('Quat tai nhiẹt',500000)">Thêm vào giỏ hàng</button>
+</div>
+
+<div class="product">
+<img src="images/2.jpg">
+<h3>Tai nghe bluetooth chụp tai Havit H670BT ANC</h3>
+
+<p class="info">Công Nghệ Âm Thanh: Chống ồn chủ động ANC, Spatial Audio, Hi-Res Audio</p>
+<p class="info">Micro: 	Có (5 micro)</p>
+<p class="info">Loa: Màng loa: 40 mm</p>
+
+<p class="price">1.700.000đ</p>
+<button onclick="addToCart('Tai nghe',1700000)">Thêm vào giỏ hàng</button>
+</div>
+
+<div class="product">
+
+<img src="images/lenovo.jpg">
+<h3>Lenovo ThinkPad X1 Carbon Gen 13 </h3>
+
+<p class="info">RAM: 32xGB</p>
+<p class="info">Bộ nhớ: 1TB</p>
+<p class="info">CPU: 4th Gen Intel Core Ultra 7-265U</p>
+
+<p class="price">47.000.000đ</p>
+
+<button onclick="addToCart('Lenovo',47000000)">Thêm vào giỏ hàng</button>
+
+</div>
+
+<div class="product">
+
+<img src="images/hp.jpg">
+
+<h3>HP ZBook X G1i</h3>
+
+<p class="info">RAM: 32GB</p>
+<p class="info">Bộ nhớ: 1TB SSD</p>
+<p class="info">CPU: Intel Core Ultra 7</p>
+
+<p class="price">30.000.000đ</p>
+
+<button onclick="addToCart('HP',30000000)">Thêm vào giỏ hàng</button>
+<div>
+
+</section>
+
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+<h4>Tổng đài hỗ trợ</h4>
+<p>Gọi mua: <a href="#">1900 232 460</a></p>
+<p>Khiếu nại: <a href="#">1800 1062</a></p>
+<p>Bảo hành: <a href="#">1900 232 464</a></p>
+</div>
+
+<div class="footer-col">
+<h4>Về công ty</h4>
+<p>Giới thiệu công ty</p>
+<p>Tuyển dụng</p>
+<p>Gửi góp ý</p>
+<p>Tìm siêu thị</p>
+</div>
+
+<div class="footer-col">
+<h4>Thông tin khác</h4>
+<p>Lịch sử mua hàng</p>
+<p>Chính sách bảo hành</p>
+<p>Chính sách đổi trả</p>
+<p>Chính sách bảo mật</p>
+</div>
+
+<div class="footer-col">
+<h4>TechShop</h4>
+<p>Website bán thiết bị công nghệ</p>
+<p>Đồ án nhóm</p>
+<p>© 2026 TechShop</p>
+</div>
+
+<div class="container">
+
+<!-- banner -->
+<!-- brand -->
+<!-- product -->
+
+</div>
+
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
